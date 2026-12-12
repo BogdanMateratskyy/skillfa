@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "mode": "local",
+  "hosts": ["claude-code", "junie"],
+  "packs": [
+    {
+      "id": "java-spring",
+      "version": "^0.1.0"
+    },
+    {
+      "id": "acme-internal",
+      "source": "vendor/skillfa-packs/acme"
+    }
+  ],
+  "analyzers": {
+    "hotspots": true,
+    "ownership": false
+  },
+  "paths": {
+    "include": ["src/**"],
+    "exclude": ["**/generated/**"]
+  },
+  "guard": {
+    "failMode": "open"
+  },
+  "profile": {
+    "commit": false
+  },
+  "scripts": {
+    "allow": [
+      {
+        "pack": "acme-internal",
+        "script": "scripts/detect.mjs"
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "expectIssuePath": "meta",
+  "input": {
+    "repo": {
+      "root": ".",
+      "vcs": "git",
+      "dirty": false
+    }
+  }
+}

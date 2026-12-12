@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "skillfaVersion": "0.1.0",
+  "mode": "team",
+  "createdAt": "2026-12-11T10:00:00Z",
+  "entries": [
+    {
+      "path": ".skillfa/config.yml",
+      "kind": "file",
+      "origin": "template",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "path": ".claude/skills/sf-core/SKILL.md",
+      "kind": "file",
+      "origin": "skill:sf-core@0.1.0",
+      "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    {
+      "path": "AGENTS.md",
+      "kind": "block",
+      "blockId": "skillfa",
+      "created": false,
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+  ]
+}

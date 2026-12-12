@@ -1,0 +1,13 @@
+{
+  "expectIssuePath": "description",
+  "input": {
+    "name": "sf-change",
+    "description": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "skillfa": {
+      "version": "0.1.0",
+      "class": "change",
+      "writes": "code",
+      "min_autonomy": "assist"
+    }
+  }
+}

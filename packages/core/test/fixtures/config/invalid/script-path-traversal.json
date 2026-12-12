@@ -1,0 +1,14 @@
+{
+  "expectIssuePath": "scripts.allow.0.script",
+  "input": {
+    "schemaVersion": 1,
+    "scripts": {
+      "allow": [
+        {
+          "pack": "acme",
+          "script": "../evil.sh"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "expectIssuePath": "createdAt",
+  "input": {
+    "schemaVersion": 1,
+    "skillfaVersion": "0.1.0",
+    "mode": "team",
+    "createdAt": "yesterday",
+    "entries": []
+  }
+}

@@ -1,0 +1,12 @@
+node_modules
+dist
+coverage
+pnpm-lock.yaml
+CHANGELOG.md
+schemas
+evals/fixtures
+docs
+README.md
+AGENTS.md
+.idea
+.codemie

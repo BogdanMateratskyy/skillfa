@@ -1,0 +1,8 @@
+{
+  "expectIssuePath": "ok",
+  "input": {
+    "schemaVersion": 1,
+    "ok": "yes",
+    "diagnostics": []
+  }
+}

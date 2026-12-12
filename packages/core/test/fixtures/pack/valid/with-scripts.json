@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "acme-internal",
+  "version": "1.2.3-beta.1",
+  "detects": ["acme.config.json"],
+  "requires": {
+    "skillfa": ">=0.1.0 <1.0.0"
+  },
+  "scripts": ["scripts/detect.mjs"]
+}

@@ -1,0 +1,7 @@
+{
+  "expectIssuePath": "mode",
+  "input": {
+    "schemaVersion": 1,
+    "mode": "everywhere"
+  }
+}

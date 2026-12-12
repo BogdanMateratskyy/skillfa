@@ -1,0 +1,19 @@
+{
+  "name": "acme-billing",
+  "version": "1.3.0",
+  "description": "Acme billing service",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "build": "node scripts/check-syntax.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.16.0"
+  },
+  "engines": {
+    "node": ">=8"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}

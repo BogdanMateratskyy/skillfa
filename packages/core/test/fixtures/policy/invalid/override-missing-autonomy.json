@@ -1,0 +1,13 @@
+{
+  "expectIssuePath": "paths.overrides.0.autonomy",
+  "input": {
+    "schemaVersion": 1,
+    "paths": {
+      "overrides": [
+        {
+          "glob": "src/**"
+        }
+      ]
+    }
+  }
+}

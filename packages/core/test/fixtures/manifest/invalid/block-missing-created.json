@@ -1,0 +1,17 @@
+{
+  "expectIssuePath": "entries.0.created",
+  "input": {
+    "schemaVersion": 1,
+    "skillfaVersion": "0.1.0",
+    "mode": "team",
+    "createdAt": "2026-12-11T10:00:00Z",
+    "entries": [
+      {
+        "path": "AGENTS.md",
+        "kind": "block",
+        "blockId": "skillfa",
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      }
+    ]
+  }
+}

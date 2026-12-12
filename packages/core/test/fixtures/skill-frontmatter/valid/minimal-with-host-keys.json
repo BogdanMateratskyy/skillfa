@@ -1,0 +1,11 @@
+{
+  "name": "sf-orient",
+  "description": "Use when starting a session. Not for changes.",
+  "allowed-tools": "Read Grep",
+  "skillfa": {
+    "version": "0.1.0",
+    "class": "understand",
+    "writes": "none",
+    "min_autonomy": "observe"
+  }
+}

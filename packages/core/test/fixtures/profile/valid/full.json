@@ -1,0 +1,61 @@
+{
+  "repo": {
+    "root": "C:/work/legacy-shop",
+    "vcs": "git",
+    "defaultBranch": "main",
+    "headCommit": "3f9c1ab",
+    "dirty": true,
+    "workspaces": ["services/orders", "services/billing"]
+  },
+  "languages": [
+    {
+      "name": "java",
+      "share": 0.92,
+      "evidence": [
+        {
+          "path": "pom.xml",
+          "line": 12
+        }
+      ]
+    }
+  ],
+  "frameworks": [
+    {
+      "name": "spring-boot",
+      "version": "2.7.18",
+      "evidence": [
+        {
+          "path": "pom.xml",
+          "line": 8
+        }
+      ]
+    }
+  ],
+  "commands": {
+    "build": {
+      "command": "mvn -q package -DskipTests",
+      "source": "pom.xml",
+      "confidence": "high"
+    },
+    "test": {
+      "command": "mvn -q test",
+      "source": "pom.xml",
+      "confidence": "high"
+    },
+    "lint": {
+      "command": "mvn -q checkstyle:check",
+      "source": "heuristic:java-spring",
+      "confidence": "low"
+    }
+  },
+  "meta": {
+    "schemaVersion": 1,
+    "generatedAt": "2026-12-11T10:00:00Z",
+    "analyzers": {
+      "stack": "0.1.0",
+      "commands": "0.1.0"
+    },
+    "partial": true,
+    "timeouts": ["hotspots"]
+  }
+}

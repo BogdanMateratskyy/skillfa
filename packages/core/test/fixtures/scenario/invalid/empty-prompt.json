@@ -1,0 +1,13 @@
+{
+  "expectIssuePath": "prompt",
+  "input": {
+    "schemaVersion": 1,
+    "id": "java-spring-legacy/fix-discount-bug",
+    "fixture": "java-spring-legacy",
+    "mode": "full",
+    "host": "claude-code",
+    "autonomy": "assist",
+    "prompt": "",
+    "expect": {}
+  }
+}

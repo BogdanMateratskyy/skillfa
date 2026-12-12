@@ -1,0 +1,13 @@
+{
+  "expectIssuePath": "when",
+  "input": {
+    "schemaVersion": 1,
+    "name": "x",
+    "autonomy_floor": "observe",
+    "steps": [
+      {
+        "skill": "sf-orient"
+      }
+    ]
+  }
+}

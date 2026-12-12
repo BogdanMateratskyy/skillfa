@@ -1,0 +1,10 @@
+{
+  "expectIssuePath": "steps",
+  "input": {
+    "schemaVersion": 1,
+    "name": "x",
+    "when": "never",
+    "autonomy_floor": "observe",
+    "steps": []
+  }
+}

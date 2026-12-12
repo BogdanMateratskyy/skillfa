@@ -1,0 +1,204 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "type": "number",
+      "const": 1
+    },
+    "autonomy": {
+      "default": "assist",
+      "type": "string",
+      "enum": [
+        "observe",
+        "propose",
+        "assist",
+        "auto"
+      ]
+    },
+    "paths": {
+      "default": {
+        "readonly": [],
+        "protected": [],
+        "writable": [],
+        "overrides": []
+      },
+      "type": "object",
+      "properties": {
+        "readonly": {
+          "default": [],
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "protected": {
+          "default": [],
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "writable": {
+          "default": [],
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "overrides": {
+          "default": [],
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "glob": {
+                "type": "string",
+                "minLength": 1
+              },
+              "autonomy": {
+                "type": "string",
+                "enum": [
+                  "observe",
+                  "propose",
+                  "assist",
+                  "auto"
+                ]
+              }
+            },
+            "required": [
+              "glob",
+              "autonomy"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "risk_tags": {
+      "default": {},
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "minLength": 1
+      },
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "commands": {
+      "default": {
+        "allow": [],
+        "ask": [],
+        "deny": []
+      },
+      "type": "object",
+      "properties": {
+        "allow": {
+          "default": [],
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "ask": {
+          "default": [],
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "deny": {
+          "default": [],
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "secrets": {
+      "default": {
+        "deny_read": []
+      },
+      "type": "object",
+      "properties": {
+        "deny_read": {
+          "default": [],
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "change_budget": {
+      "type": "object",
+      "properties": {
+        "max_files": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "max_loc": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "max_new_deps": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        }
+      },
+      "additionalProperties": false
+    },
+    "require": {
+      "type": "object",
+      "properties": {
+        "tests_for_behavior_change": {
+          "type": "boolean"
+        },
+        "characterization_for_untested": {
+          "type": "boolean"
+        },
+        "cleanup": {
+          "type": "string",
+          "enum": [
+            "none",
+            "touched-lines"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "contracts_frozen": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "required": [
+    "schemaVersion"
+  ],
+  "additionalProperties": false,
+  "title": "Skillfa policy",
+  "description": "Contents of .skillfa/policy.yml: write authority, command rules, risk tags, change budget and autonomy."
+}

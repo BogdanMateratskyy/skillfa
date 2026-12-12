@@ -1,0 +1,13 @@
+{
+  "expectIssuePath": "skillfa.class",
+  "input": {
+    "name": "sf-change",
+    "description": "Use when x. Not for y.",
+    "skillfa": {
+      "version": "0.1.0",
+      "class": "magic",
+      "writes": "code",
+      "min_autonomy": "assist"
+    }
+  }
+}

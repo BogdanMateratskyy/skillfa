@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "name": "fix-bug",
+  "when": "a defect report, failing test, or unexpected behaviour in existing code",
+  "autonomy_floor": "assist",
+  "steps": [
+    {
+      "skill": "sf-orient"
+    },
+    {
+      "skill": "sf-fix",
+      "phase": "reproduce"
+    },
+    {
+      "skill": "sf-impact",
+      "when": "risk >= medium or hotspot"
+    },
+    {
+      "skill": "sf-characterize",
+      "when": "target lacks tests",
+      "gate": "baseline_green"
+    },
+    {
+      "skill": "sf-fix",
+      "phase": "fix"
+    },
+    {
+      "skill": "sf-review"
+    },
+    {
+      "skill": "sf-remember"
+    }
+  ],
+  "verify": ["tests", "lint", "check_diff"]
+}

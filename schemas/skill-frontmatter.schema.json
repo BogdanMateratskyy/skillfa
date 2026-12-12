@@ -1,0 +1,158 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "pattern": "^sf-[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 250
+    },
+    "license": {
+      "type": "string",
+      "minLength": 1
+    },
+    "skillfa": {
+      "type": "object",
+      "properties": {
+        "version": {
+          "type": "string",
+          "pattern": "^(0|[1-9]\\d*)\\.(0|[1-9]\\d*)\\.(0|[1-9]\\d*)(?:-[0-9A-Za-z-]+(?:\\.[0-9A-Za-z-]+)*)?(?:\\+[0-9A-Za-z-]+(?:\\.[0-9A-Za-z-]+)*)?$"
+        },
+        "class": {
+          "type": "string",
+          "enum": [
+            "protocol",
+            "understand",
+            "change",
+            "learn",
+            "meta"
+          ]
+        },
+        "writes": {
+          "type": "string",
+          "enum": [
+            "none",
+            "knowledge",
+            "code"
+          ]
+        },
+        "min_autonomy": {
+          "type": "string",
+          "enum": [
+            "observe",
+            "propose",
+            "assist",
+            "auto"
+          ]
+        },
+        "requires": {
+          "default": {
+            "cli": "optional",
+            "tools": []
+          },
+          "type": "object",
+          "properties": {
+            "cli": {
+              "default": "optional",
+              "type": "string",
+              "enum": [
+                "none",
+                "optional",
+                "required"
+              ]
+            },
+            "tools": {
+              "default": [],
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "additionalProperties": false
+        },
+        "needs_context": {
+          "default": [],
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "stacks": {
+          "default": "any",
+          "anyOf": [
+            {
+              "type": "string",
+              "const": "any"
+            },
+            {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          ]
+        },
+        "budget": {
+          "default": {
+            "body_lines": 150,
+            "always_on_tokens": 0
+          },
+          "type": "object",
+          "properties": {
+            "body_lines": {
+              "default": 150,
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 150
+            },
+            "always_on_tokens": {
+              "default": 0,
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 2500
+            }
+          },
+          "additionalProperties": false
+        },
+        "overrides": {
+          "type": "string",
+          "const": "core"
+        },
+        "generated": {
+          "type": "boolean"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "version",
+        "class",
+        "writes",
+        "min_autonomy"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "name",
+    "description",
+    "skillfa"
+  ],
+  "additionalProperties": {},
+  "title": "Skillfa skill frontmatter",
+  "description": "YAML frontmatter of a SKILL.md, including the namespaced `skillfa:` block."
+}

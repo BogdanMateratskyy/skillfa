@@ -1,0 +1,6 @@
+{
+  "expectIssuePath": "schemaVersion",
+  "input": {
+    "schemaVersion": 2
+  }
+}

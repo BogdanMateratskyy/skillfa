@@ -1,0 +1,9 @@
+{
+  "expectIssuePath": "require.cleanup",
+  "input": {
+    "schemaVersion": 1,
+    "require": {
+      "cleanup": "all"
+    }
+  }
+}

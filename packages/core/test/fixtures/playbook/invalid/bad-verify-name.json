@@ -1,0 +1,15 @@
+{
+  "expectIssuePath": "verify.0",
+  "input": {
+    "schemaVersion": 1,
+    "name": "x",
+    "when": "never",
+    "autonomy_floor": "observe",
+    "steps": [
+      {
+        "skill": "sf-orient"
+      }
+    ],
+    "verify": ["Run Tests"]
+  }
+}

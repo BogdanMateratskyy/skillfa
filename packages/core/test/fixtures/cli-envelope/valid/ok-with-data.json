@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "data": {
+    "target": "src/orders/Discount.java",
+    "chunks": []
+  },
+  "diagnostics": []
+}

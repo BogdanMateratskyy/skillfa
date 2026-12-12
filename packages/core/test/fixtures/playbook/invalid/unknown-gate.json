@@ -1,0 +1,18 @@
+{
+  "expectIssuePath": "steps.1.gate",
+  "input": {
+    "schemaVersion": 1,
+    "name": "x",
+    "when": "never",
+    "autonomy_floor": "observe",
+    "steps": [
+      {
+        "skill": "sf-orient"
+      },
+      {
+        "skill": "sf-fix",
+        "gate": "vibes_check"
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "expectIssuePath": "commands.allow",
+  "input": {
+    "schemaVersion": 1,
+    "commands": {
+      "allow": "npm test*"
+    }
+  }
+}

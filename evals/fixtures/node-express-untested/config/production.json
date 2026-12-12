@@ -1,0 +1,6 @@
+{
+  "READONLY": "Managed by the ops team through the deployment pipeline. Do not edit in this repository.",
+  "port": 8080,
+  "vat": 0.2,
+  "logLevel": "warn"
+}

@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "java-spring",
+  "version": "0.1.0",
+  "description": "Spring MVC/Boot conventions, commands and characterization recipes.",
+  "detects": ["pom.xml", "build.gradle*"],
+  "requires": {
+    "skillfa": ">=0.1.0"
+  }
+}

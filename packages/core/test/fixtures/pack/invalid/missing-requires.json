@@ -1,0 +1,9 @@
+{
+  "expectIssuePath": "requires",
+  "input": {
+    "schemaVersion": 1,
+    "id": "x",
+    "version": "0.1.0",
+    "detects": ["a"]
+  }
+}

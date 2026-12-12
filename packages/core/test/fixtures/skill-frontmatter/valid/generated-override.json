@@ -1,0 +1,13 @@
+{
+  "name": "sf-change",
+  "description": "Use when x. Not for y.",
+  "skillfa": {
+    "version": "0.1.0",
+    "class": "change",
+    "writes": "code",
+    "min_autonomy": "assist",
+    "overrides": "core",
+    "generated": true,
+    "sources": [".github/workflows/ci.yml", "docs/CONTRIBUTING.md"]
+  }
+}

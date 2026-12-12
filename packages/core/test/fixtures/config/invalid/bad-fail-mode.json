@@ -1,0 +1,9 @@
+{
+  "expectIssuePath": "guard.failMode",
+  "input": {
+    "schemaVersion": 1,
+    "guard": {
+      "failMode": "ignore"
+    }
+  }
+}

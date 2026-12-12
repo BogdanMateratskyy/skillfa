@@ -1,0 +1,9 @@
+{
+  "expectIssuePath": "change_budget.max_files",
+  "input": {
+    "schemaVersion": 1,
+    "change_budget": {
+      "max_files": -1
+    }
+  }
+}

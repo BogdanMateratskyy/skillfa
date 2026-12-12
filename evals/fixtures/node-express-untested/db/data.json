@@ -1,0 +1,7 @@
+{
+  "users": [
+    { "id": 1, "name": "Jane Doe", "email": "jane@example.com", "active": true, "balance": 0 },
+    { "id": 2, "name": "Old Customer", "email": "old@example.com", "active": false, "balance": 120 }
+  ],
+  "invoices": []
+}

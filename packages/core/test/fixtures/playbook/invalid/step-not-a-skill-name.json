@@ -1,0 +1,14 @@
+{
+  "expectIssuePath": "steps.0.skill",
+  "input": {
+    "schemaVersion": 1,
+    "name": "x",
+    "when": "never",
+    "autonomy_floor": "observe",
+    "steps": [
+      {
+        "skill": "orient"
+      }
+    ]
+  }
+}

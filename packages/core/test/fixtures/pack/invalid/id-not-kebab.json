@@ -1,0 +1,12 @@
+{
+  "expectIssuePath": "id",
+  "input": {
+    "schemaVersion": 1,
+    "id": "Java_Spring",
+    "version": "0.1.0",
+    "detects": ["a"],
+    "requires": {
+      "skillfa": ">=0.1.0"
+    }
+  }
+}

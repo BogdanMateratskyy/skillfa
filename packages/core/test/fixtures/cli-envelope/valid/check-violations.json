@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "ok": false,
+  "data": {
+    "violations": [
+      {
+        "rule": "protected-path",
+        "path": "db/migrations/V12__x.sql",
+        "message": "requires explicit approval"
+      }
+    ]
+  },
+  "diagnostics": [
+    {
+      "level": "warning",
+      "code": "CHECK_VIOLATIONS",
+      "message": "1 policy violation",
+      "hint": "Ask for approval or revert the change."
+    }
+  ]
+}

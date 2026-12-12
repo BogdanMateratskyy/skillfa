@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "ok": false,
+  "diagnostics": [
+    {
+      "level": "error",
+      "code": "NOT_A_REPO",
+      "message": "No repository found.",
+      "path": "sub/dir"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "autonomy": "assist",
+  "paths": {
+    "readonly": ["vendor/**", "**/generated/**", "dist/**"],
+    "protected": ["**/migrations/**", ".github/workflows/**", "infra/prod/**"],
+    "writable": [],
+    "overrides": [
+      {
+        "glob": "src/billing/**",
+        "autonomy": "propose"
+      }
+    ]
+  },
+  "risk_tags": {
+    "auth": ["**/auth/**", "**/security/**"],
+    "payments": ["src/billing/**"],
+    "data": ["**/migrations/**", "**/*Repository*"]
+  },
+  "commands": {
+    "allow": ["npm test*", "mvn -q test*", "git status", "git diff*"],
+    "ask": ["npm install*", "mvn install*", "git commit*"],
+    "deny": ["rm -rf*", "git push --force*", "curl * | sh", "* .env*"]
+  },
+  "secrets": {
+    "deny_read": ["**/.env*", "**/*.pem", "**/id_rsa*", "**/secrets/**"]
+  },
+  "change_budget": {
+    "max_files": 15,
+    "max_loc": 600,
+    "max_new_deps": 0
+  },
+  "require": {
+    "tests_for_behavior_change": true,
+    "characterization_for_untested": true,
+    "cleanup": "touched-lines"
+  },
+  "contracts_frozen": ["openapi/**", "**/*.proto", "db/schema.sql"]
+}

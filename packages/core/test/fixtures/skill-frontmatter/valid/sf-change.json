@@ -1,0 +1,21 @@
+{
+  "name": "sf-change",
+  "description": "Use when implementing a behaviour change, feature or fix in an existing codebase under policy. Not for read-only questions (sf-explain) or planning only (sf-plan).",
+  "license": "Apache-2.0",
+  "skillfa": {
+    "version": "0.1.0",
+    "class": "change",
+    "writes": "code",
+    "min_autonomy": "assist",
+    "requires": {
+      "cli": "optional",
+      "tools": ["shell", "edit"]
+    },
+    "needs_context": ["policy", "conventions", "commands"],
+    "stacks": "any",
+    "budget": {
+      "body_lines": 150,
+      "always_on_tokens": 0
+    }
+  }
+}

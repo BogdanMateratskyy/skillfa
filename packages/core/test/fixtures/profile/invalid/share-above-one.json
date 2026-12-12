@@ -1,0 +1,20 @@
+{
+  "expectIssuePath": "languages.0.share",
+  "input": {
+    "repo": {
+      "root": ".",
+      "vcs": "git",
+      "dirty": false
+    },
+    "meta": {
+      "schemaVersion": 1,
+      "generatedAt": "2026-12-11T10:00:00Z"
+    },
+    "languages": [
+      {
+        "name": "java",
+        "share": 1.5
+      }
+    ]
+  }
+}

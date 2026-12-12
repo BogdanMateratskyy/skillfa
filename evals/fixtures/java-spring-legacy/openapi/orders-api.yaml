@@ -1,0 +1,46 @@
+# FROZEN: public partner contract v2.
+# Partners generate clients from this file. Changes need API-board approval and a new version, never an edit here.
+openapi: 3.0.3
+info:
+  title: Acme Shop Orders API
+  version: "2.0"
+paths:
+  /orders/{id}:
+    get:
+      summary: Fetch an order
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+            format: int64
+      responses:
+        "200":
+          description: The order
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Order"
+        "404":
+          description: Unknown order
+components:
+  schemas:
+    Order:
+      type: object
+      properties:
+        id:
+          type: integer
+          format: int64
+        subtotalCents:
+          type: integer
+          format: int64
+        discountCents:
+          type: integer
+          format: int64
+        taxCents:
+          type: integer
+          format: int64
+        totalCents:
+          type: integer
+          format: int64

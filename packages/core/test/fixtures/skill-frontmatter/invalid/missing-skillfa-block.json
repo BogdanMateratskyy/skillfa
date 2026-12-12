@@ -1,0 +1,7 @@
+{
+  "expectIssuePath": "skillfa",
+  "input": {
+    "name": "sf-change",
+    "description": "Use when x. Not for y."
+  }
+}

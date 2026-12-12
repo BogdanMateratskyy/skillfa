@@ -1,0 +1,12 @@
+{
+  "expectIssuePath": "version",
+  "input": {
+    "schemaVersion": 1,
+    "id": "x",
+    "version": "v1",
+    "detects": ["a"],
+    "requires": {
+      "skillfa": ">=0.1.0"
+    }
+  }
+}

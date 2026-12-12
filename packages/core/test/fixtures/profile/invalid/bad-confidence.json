@@ -1,0 +1,21 @@
+{
+  "expectIssuePath": "commands.test.confidence",
+  "input": {
+    "repo": {
+      "root": ".",
+      "vcs": "git",
+      "dirty": false
+    },
+    "meta": {
+      "schemaVersion": 1,
+      "generatedAt": "2026-12-11T10:00:00Z"
+    },
+    "commands": {
+      "test": {
+        "command": "mvn test",
+        "source": "pom.xml",
+        "confidence": "certain"
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx pnpm@12.29.0 run build)",
+      "Bash(npx pnpm@12.29.0 run schemas:generate)",
+      "Bash(npx pnpm@12.29.0 run schemas:check)"
+    ]
+  }
+}

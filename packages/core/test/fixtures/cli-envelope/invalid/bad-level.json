@@ -1,0 +1,14 @@
+{
+  "expectIssuePath": "diagnostics.0.level",
+  "input": {
+    "schemaVersion": 1,
+    "ok": false,
+    "diagnostics": [
+      {
+        "level": "fatal",
+        "code": "X",
+        "message": "boom"
+      }
+    ]
+  }
+}

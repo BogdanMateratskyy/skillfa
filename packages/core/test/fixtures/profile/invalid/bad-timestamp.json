@@ -1,0 +1,14 @@
+{
+  "expectIssuePath": "meta.generatedAt",
+  "input": {
+    "repo": {
+      "root": ".",
+      "vcs": "git",
+      "dirty": false
+    },
+    "meta": {
+      "schemaVersion": 1,
+      "generatedAt": "11 Dec 2026"
+    }
+  }
+}

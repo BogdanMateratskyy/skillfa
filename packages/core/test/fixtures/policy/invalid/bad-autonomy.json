@@ -1,0 +1,7 @@
+{
+  "expectIssuePath": "autonomy",
+  "input": {
+    "schemaVersion": 1,
+    "autonomy": "yolo"
+  }
+}
