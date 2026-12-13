@@ -110,16 +110,17 @@ behaviour is uniform and testable.
 
 ## 7. Host capability matrix (hypotheses to verify in the adapter spike, M1-0 / M3-1)
 
-| Host | Skills dir | Instruction file | Pre-tool hook | MCP | Notes |
-|---|---|---|---|---|---|
-| Claude Code | `.claude/skills/` | `CLAUDE.md`/`AGENTS.md` | yes (settings hooks) | yes | First adapter (reference); full degradation ladder |
-| Junie | `.junie/skills/` (per plugin-junie README) | `.junie/AGENTS.md` / `AGENTS.md` | unknown | yes | Second adapter; reuses plugin-junie install layout |
-| GitHub Copilot | skills location TBD; `.github/copilot-instructions.md`, `.github/instructions/*.instructions.md` | same | no | partial | Likely instructions-only -> compile skills to path-scoped instructions |
-| Cursor | `.cursor/rules/*.mdc` | rules | no | yes | Skills compiled to rules with `description`/`globs` |
-| Codex / generic | `AGENTS.md` | `AGENTS.md` | no | varies | Fallback adapter: block + `.skillfa/skills/` read on demand |
+| Host | Project skills dir | User skills dir | Instruction file | Pre-tool hook | MCP | Frontmatter |
+|---|---|---|---|---|---|---|
+| Claude Code | `.claude/skills/<skill>/SKILL.md` | `~/.claude/skills/<skill>/SKILL.md` | `CLAUDE.md`, plus generic `AGENTS.md` target | Settings-based; probe exact PreToolUse fixture | confirmed CLI/config support | `name`/`description` confirmed; namespaced-key strictness unknown |
+| Junie | `.junie/skills/<skill>/SKILL.md` (probe project discovery) | `~/.junie/skills/<skill>/SKILL.md` (confirmed dir; probe discovery) | guideline support; exact `AGENTS.md`/`.junie/AGENTS.md` precedence unknown | unknown; no hook option in CLI help | confirmed CLI/config locations | unknown strictness; probe namespaced block |
+| GitHub Copilot | TBD | TBD | `.github/copilot-instructions.md`, `.github/instructions/*.instructions.md` | no | partial | TBD |
+| Cursor | `.cursor/rules/*.mdc` | TBD | rules | no | yes | TBD |
+| Codex / generic | `AGENTS.md` | varies | `AGENTS.md` | no | varies | varies |
 
-Anything marked TBD/unknown is verified by a documented probe test per host before the adapter is declared
-supported; unsupported capabilities fall back to the next degradation mode (doc 02 s.6).
+The Claude and Junie findings are documented in `docs/adr/0010-host-capabilities.md`. Anything marked TBD or
+unknown requires a documented probe test before the adapter is declared supported. Unsupported capabilities
+fall back to the next degradation mode (doc 02 s.6).
 
 ## 8. Monorepos and multi-host repos
 

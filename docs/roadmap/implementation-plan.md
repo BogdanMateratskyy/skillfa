@@ -23,7 +23,7 @@ Goal: a green, empty-but-structured monorepo with the contracts (schemas) everyt
 - [x] **M0-1** Bootstrap monorepo: pnpm workspace, strict TS, eslint/prettier, vitest, changesets, `ci.yml` matrix (win/linux/mac x Node 22), LICENSE. *AC:* `pnpm -r build test lint` green on all three OSes with placeholder tests.
 - [x] **M0-2** `@skillfa/core` schemas (zod) + JSON Schema generation + drift check: `config`, `policy`, `manifest`, `skill-frontmatter`, `playbook`, `pack`, `profile` (v0 subset), `scenario`, CLI envelope. *AC:* each schema has valid/invalid fixtures; `schemas/` regenerated in CI with no diff.
 - [x] **M0-3** Fixtures: `java-spring-legacy` and `node-express-untested` with seeded traps (doc 08 s.2). *AC:* each builds/tests offline; traps documented in a `TRAPS.md`.
-- [ ] **M0-4** Host capability spike for Claude Code and Junie (skills dir, instruction file, hooks, MCP, frontmatter strictness, user-level dirs). *AC:* findings recorded as `docs/adr/0010-host-capabilities.md`; doc 05 s.7 table updated; unknowns listed.
+- [x] **M0-4** Host capability spike for Claude Code and Junie (skills dir, instruction file, hooks, MCP, frontmatter strictness, user-level dirs). *AC:* findings recorded as `docs/adr/0010-host-capabilities.md`; doc 05 s.7 table updated; unknowns listed.
 
 ## M1 - Walking skeleton: inject + core skills (~4 wks)
 

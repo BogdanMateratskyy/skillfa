@@ -81,7 +81,7 @@ One-paragraph purpose and non-goals.
 - Next step:
 ```
 
-## 3. Catalog (v1 target: 20 skills; MVP = 9, marked **M1**)
+## 3. Catalog (v1 target: 21 skills; MVP = 9, marked **M1**)
 
 | Skill | Class | Writes | Purpose |
 |---|---|---|---|
@@ -94,6 +94,7 @@ One-paragraph purpose and non-goals.
 | `sf-impact` | understand | none | Blast radius of a proposed change (callers, tests, config, owners) |
 | `sf-risk` | understand | none | Risk class low/med/high with reasons and the smallest safe next step |
 | `sf-plan` **M1** | understand | none | Scoped plan: files, authority, verification, blockers |
+| `sf-spec-planning` | change | code (docs) | Optional, explicitly requested requirements, implementation plan and traceable task checklist |
 | `sf-characterize` **M1** | change | code (tests only) | Pin existing behaviour with characterization/golden tests before change |
 | `sf-change` **M1** | change | code | Implement a change within policy and budget |
 | `sf-fix` **M1** | change | code | Reproduce -> root cause -> minimal fix -> regression test |
